@@ -1,26 +1,23 @@
 <div align="center">
 
+<img
+  src="assets/profile-banner.png"
+  alt="Data & AI Solutions Engineer"
+  width="100%"
+/>
+
+<br/>
+
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=700&color=39D98A&center=true&vCenter=true&width=850&lines=Turning+business+data+into+clear+decisions.;Building+predictive+systems+with+machine+learning.;Engineering+grounded+AI+applications.;Connecting+data%2C+models%2C+and+products." alt="Data and AI engineering introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=700&color=39D98A&center=true&vCenter=true&width=850&lines=Turning+business+data+into+clear+decisions.;Building+predictive+systems+with+machine+learning.;Engineering+grounded+AI+applications.;Connecting+data%2C+models%2C+and+products."
+  alt="Data and AI engineering introduction"/>
 </a>
 
 # Data & AI Solutions Engineer
 
 **I connect business data, predictive models, and AI applications to build useful, reliable products.**
 
-<br/>
-
-<a href="https://www.linkedin.com/in/youssef-elzahar-620855186/"><img src="https://img.shields.io/badge/LINKEDIN-071321?style=for-the-badge&logo=linkedin&logoColor=25C6DA" alt="LinkedIn"/></a>
-<a href="https://github.com/youssefelzahar"><img src="https://img.shields.io/badge/GITHUB-071321?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="GitHub"/></a>
-<a href="https://youssefelzahar.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-071321?style=for-the-badge&logo=githubpages&logoColor=39D98A" alt="Portfolio"/></a>
-<a href="mailto:youssefalzahar12@gmail.com"><img src="https://img.shields.io/badge/EMAIL-071321?style=for-the-badge&logo=gmail&logoColor=F5A623" alt="Email"/></a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/DATA%20INTELLIGENCE-071321?style=for-the-badge&logo=powerbi&logoColor=25C6DA" alt="Data intelligence"/>
-<img src="https://img.shields.io/badge/MACHINE%20LEARNING-071321?style=for-the-badge&logo=scikitlearn&logoColor=39D98A" alt="Machine learning"/>
-<img src="https://img.shields.io/badge/AI%20APPLICATIONS-071321?style=for-the-badge&logo=openai&logoColor=25C6DA" alt="AI applications"/>
-<img src="https://img.shields.io/badge/SYSTEMS%20ENGINEERING-071321?style=for-the-badge&logo=docker&logoColor=39D98A" alt="Systems engineering"/>
+<!-- Keep your LinkedIn, GitHub, Portfolio and Email badges here -->
 
 </div>
 
