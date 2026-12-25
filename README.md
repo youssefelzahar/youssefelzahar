@@ -15,6 +15,13 @@
 [Portfolio](https://youssefelzahar.github.io/) ·
 [Email](mailto:youssefalzahar12@gmail.com)
 
+<br/>
+
+<img src="https://img.shields.io/badge/PYTHON-071321?style=for-the-badge&logo=python&logoColor=39D98A" alt="Python"/>
+<img src="https://img.shields.io/badge/MACHINE%20LEARNING-071321?style=for-the-badge&logo=scikitlearn&logoColor=25C6DA" alt="Machine Learning"/>
+<img src="https://img.shields.io/badge/AI%20ENGINEERING-071321?style=for-the-badge&logo=openai&logoColor=39D98A" alt="AI Engineering"/>
+<img src="https://img.shields.io/badge/DATA%20ANALYTICS-071321?style=for-the-badge&logo=powerbi&logoColor=25C6DA" alt="Data Analytics"/>
+
 </div>
 
 ---
@@ -154,13 +161,13 @@ An analytics and AI platform designed to investigate KPI movements, surface cont
 
 ```mermaid
 flowchart LR
-    U[Users / Clients] --> G[API Gateway / Load Balancer]
-    G --> API[Backend Services]
-    API --> ML[ML Inference]
-    API --> AI[LLM / RAG Agents]
-    API --> DB[(Operational Database)]
-    API --> Q[Message Queue]
-    ML --> MON[Monitoring]
+    U["Users / Clients"] --> G["API Gateway / Load Balancer"]
+    G --> API["Backend Services"]
+    API --> ML["ML Inference"]
+    API --> AI["LLM / RAG Agents"]
+    API --> DB[("Operational Database")]
+    API --> Q["Message Queue"]
+    ML --> MON["Monitoring & Observability"]
     AI --> MON
     DB --> MON
     Q --> MON
