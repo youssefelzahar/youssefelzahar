@@ -1,14 +1,12 @@
 <div align="center">
 
-<img src="assets/profile-banner.png" alt="Youssef Elzahar — Data Analyst, Data Scientist and AI Engineer" width="100%"/>
-
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=700&color=39D98A&center=true&vCenter=true&width=760&lines=Turning+raw+data+into+decisions.;Building+machine+learning+systems.;Engineering+RAG+and+AI+solutions.;From+data+processing+to+scalable+systems." alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=700&color=39D98A&center=true&vCenter=true&width=800&lines=Turning+complex+data+into+actionable+intelligence.;Building+predictive+machine+learning+solutions.;Engineering+LLM-powered+applications.;Connecting+analytics%2C+AI%2C+and+scalable+systems." alt="Typing introduction"/>
 </a>
 
-**Data Analyst · Data Scientist · AI Engineer**
+# Data & AI Solutions Engineer
 
-*From data processing and analysis to machine learning, AI systems, backend engineering and scalable architecture.*
+*Turning raw data into intelligence and engineering it into practical, scalable solutions.*
 
 [LinkedIn](https://www.linkedin.com/in/youssef-elzahar-620855186/) ·
 [GitHub](https://github.com/youssefelzahar) ·
@@ -18,9 +16,9 @@
 <br/>
 
 <img src="https://img.shields.io/badge/PYTHON-071321?style=for-the-badge&logo=python&logoColor=39D98A" alt="Python"/>
-<img src="https://img.shields.io/badge/MACHINE%20LEARNING-071321?style=for-the-badge&logo=scikitlearn&logoColor=25C6DA" alt="Machine Learning"/>
-<img src="https://img.shields.io/badge/AI%20ENGINEERING-071321?style=for-the-badge&logo=openai&logoColor=39D98A" alt="AI Engineering"/>
-<img src="https://img.shields.io/badge/DATA%20ANALYTICS-071321?style=for-the-badge&logo=powerbi&logoColor=25C6DA" alt="Data Analytics"/>
+<img src="https://img.shields.io/badge/DATA%20INTELLIGENCE-071321?style=for-the-badge&logo=powerbi&logoColor=25C6DA" alt="Data Intelligence"/>
+<img src="https://img.shields.io/badge/MACHINE%20LEARNING-071321?style=for-the-badge&logo=scikitlearn&logoColor=39D98A" alt="Machine Learning"/>
+<img src="https://img.shields.io/badge/AI%20SYSTEMS-071321?style=for-the-badge&logo=openai&logoColor=25C6DA" alt="AI Systems"/>
 
 </div>
 
@@ -28,12 +26,12 @@
 
 ## `> whoami`
 
-I'm a Computer Science graduate focused on building practical data and AI solutions. My work connects business analytics, predictive modeling, LLM-powered applications and backend systems.
+I'm a Computer Science graduate focused on engineering end-to-end data and AI solutions. I combine business intelligence, machine learning, LLM-powered applications, and backend development to transform complex data into useful products and business capabilities.
 
-- **Analytics:** SQL, Python, Power BI, KPI reporting and ERP data.
-- **Data Science:** EDA, feature engineering, classification, forecasting and model evaluation.
-- **AI Engineering:** RAG systems, LLM integrations, embeddings and agent workflows.
-- **Backend & Systems:** FastAPI, APIs, databases, Docker and system design.
+- **Data Intelligence:** SQL, Python, Power BI, KPI reporting and ERP analytics.
+- **Predictive Modeling:** EDA, feature engineering, classification, forecasting and model evaluation.
+- **Applied AI:** RAG systems, LLM integrations, embeddings and agent workflows.
+- **Systems Engineering:** FastAPI, REST APIs, databases, Docker and scalable architecture.
 
 ---
 
