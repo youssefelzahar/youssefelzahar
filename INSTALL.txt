@@ -1,0 +1,3 @@
+Replace the README.md in your profile repository (youssefelzahar/youssefelzahar) with this file.
+The README uses the existing assets/pixel-mascot.gif file in your repository.
+The old profile-banner.png is intentionally not referenced because its embedded text still lists the previous three job titles.

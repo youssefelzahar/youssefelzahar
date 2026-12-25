@@ -1,55 +1,118 @@
 <div align="center">
 
-<img src="assets/profile-banner.png" alt="Youssef Elzahar — Data Analyst, Data Scientist and AI Engineer" width="100%"/>
-
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=700&color=39D98A&center=true&vCenter=true&width=760&lines=Turning+raw+data+into+decisions.;Building+machine+learning+systems.;Engineering+RAG+and+AI+solutions.;From+data+processing+to+scalable+systems." alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=700&color=39D98A&center=true&vCenter=true&width=850&lines=Turning+business+data+into+clear+decisions.;Building+predictive+systems+with+machine+learning.;Engineering+grounded+AI+applications.;Connecting+data%2C+models%2C+and+products." alt="Data and AI engineering introduction"/>
 </a>
 
 # Data & AI Solutions Engineer
 
-*Turning raw data into intelligence and engineering it into practical, scalable solutions.*
-
-[LinkedIn](https://www.linkedin.com/in/youssef-elzahar-620855186/) ·
-[GitHub](https://github.com/youssefelzahar) ·
-[Portfolio](https://youssefelzahar.github.io/) ·
-[Email](mailto:youssefalzahar12@gmail.com)
+**I connect business data, predictive models, and AI applications to build useful, reliable products.**
 
 <br/>
 
-<img src="https://img.shields.io/badge/PYTHON-071321?style=for-the-badge&logo=python&logoColor=39D98A" alt="Python"/>
-<img src="https://img.shields.io/badge/MACHINE%20LEARNING-071321?style=for-the-badge&logo=scikitlearn&logoColor=25C6DA" alt="Machine Learning"/>
-<img src="https://img.shields.io/badge/AI%20ENGINEERING-071321?style=for-the-badge&logo=openai&logoColor=39D98A" alt="AI Engineering"/>
-<img src="https://img.shields.io/badge/DATA%20ANALYTICS-071321?style=for-the-badge&logo=powerbi&logoColor=25C6DA" alt="Data Analytics"/>
+<a href="https://www.linkedin.com/in/youssef-elzahar-620855186/"><img src="https://img.shields.io/badge/LINKEDIN-071321?style=for-the-badge&logo=linkedin&logoColor=25C6DA" alt="LinkedIn"/></a>
+<a href="https://github.com/youssefelzahar"><img src="https://img.shields.io/badge/GITHUB-071321?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="GitHub"/></a>
+<a href="https://youssefelzahar.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-071321?style=for-the-badge&logo=githubpages&logoColor=39D98A" alt="Portfolio"/></a>
+<a href="mailto:youssefalzahar12@gmail.com"><img src="https://img.shields.io/badge/EMAIL-071321?style=for-the-badge&logo=gmail&logoColor=F5A623" alt="Email"/></a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/DATA%20INTELLIGENCE-071321?style=for-the-badge&logo=powerbi&logoColor=25C6DA" alt="Data intelligence"/>
+<img src="https://img.shields.io/badge/MACHINE%20LEARNING-071321?style=for-the-badge&logo=scikitlearn&logoColor=39D98A" alt="Machine learning"/>
+<img src="https://img.shields.io/badge/AI%20APPLICATIONS-071321?style=for-the-badge&logo=openai&logoColor=25C6DA" alt="AI applications"/>
+<img src="https://img.shields.io/badge/SYSTEMS%20ENGINEERING-071321?style=for-the-badge&logo=docker&logoColor=39D98A" alt="Systems engineering"/>
 
 </div>
 
 ---
 
-## `> whoami`
+## `> what_i_build`
 
-I'm a Computer Science graduate focused on building practical data and AI solutions. My work connects business analytics, predictive modeling, LLM-powered applications and backend systems.
+I work across the journey from operational data to intelligent products. My focus is not only on building models or dashboards, but on connecting the pieces into solutions that can be used, evaluated, and maintained.
 
-- **Analytics:** SQL, Python, Power BI, KPI reporting and ERP data.
-- **Data Science:** EDA, feature engineering, classification, forecasting and model evaluation.
-- **AI Engineering:** RAG systems, LLM integrations, embeddings and agent workflows.
-- **Backend & Systems:** FastAPI, APIs, databases, Docker and system design.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Business & Data Intelligence
+
+- ERP data extraction and transformation
+- SQL-based analysis and KPI reporting
+- Power BI dashboards and business metrics
+- Data profiling, quality checks, and exploration
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ Predictive Intelligence
+
+- Exploratory data analysis and feature engineering
+- Classification and forecasting
+- Model evaluation and threshold selection
+- Translating model outputs into business decisions
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ AI-Powered Applications
+
+- Retrieval-Augmented Generation (RAG)
+- LLM integration and structured outputs
+- Embeddings, semantic search, and knowledge graphs
+- Tool-connected and agent-oriented workflows
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ Backend & Systems Engineering
+
+- FastAPI services and REST APIs
+- Database design and integration
+- Docker, asynchronous processing, and message queues
+- Load testing, monitoring, and system reliability
+
+</td>
+</tr>
+</table>
 
 ---
 
-## `> end_to_end_workflow`
+## `> engineering_approach`
 
-<div align="center">
+I think about solutions as a connected lifecycle: establish trustworthy data, build the right intelligence for the problem, expose it through a usable product, and monitor how it behaves.
 
-`DATA SOURCES` → `PROCESSING & ENGINEERING` → `ANALYSIS & BI` → `ML MODELING` → `AI / LLMs` → `BACKEND & APIs` → `SYSTEM DESIGN & SCALING` → `MONITORING`
+```mermaid
+flowchart TB
+    S["Business & Operational Data"] --> I["Ingestion & Validation"]
+    I --> F[("Curated Data Foundation")]
 
-</div>
+    F --> BI["Analytics & BI"]
+    F --> ML["Predictive Machine Learning"]
+    F --> AI["RAG & AI Applications"]
 
-I enjoy working across the full lifecycle: extracting and validating data, preparing features, analyzing patterns, training models, exposing capabilities through APIs, and designing systems that can be monitored and scaled.
+    BI --> API["APIs & Product Interfaces"]
+    ML --> API
+    AI --> API
+
+    API --> O["Monitoring & Evaluation"]
+    O -. "feedback and improvement" .-> F
+```
+
+### Engineering principles
+
+- **Evidence over assumptions:** analytical explanations should be traceable to data and computations.
+- **Business-aware evaluation:** model thresholds and errors should be considered in terms of their operational cost.
+- **Reliable delivery:** APIs, data pipelines, and models need testing, observability, and clear failure behavior.
+- **Responsible claims:** distinguish measured results from simulations, assumptions, and future work.
+- **End-to-end ownership:** connect data preparation, intelligence, backend services, and the user experience.
 
 ---
 
 ## `> featured_projects`
+
+These projects represent three sides of the same goal: turning data into useful decisions and intelligent applications.
 
 <table>
 <tr>
@@ -57,36 +120,49 @@ I enjoy working across the full lifecycle: extracting and validating data, prepa
 
 ### ⚡ Real-Time Transaction Fraud Detection
 
-A transaction-scoring system designed around fraud risk, business decision policies and operational reliability.
+A transaction risk-scoring system that combines ML predictions with business decision policies and operational infrastructure.
 
-- XGBoost model experiments and evaluation
-- FastAPI prediction service
-- Approve / review / decline decision flow
-- Nginx load balancing and multiple API instances
-- Kafka prediction events and ML monitoring
-- Latency, throughput and failure testing
+**What I built**
+- XGBoost experiments with chronological validation and test splits
+- Cost-aware threshold selection and an `approve / review / decline` decision engine
+- FastAPI scoring service with server-side account balance lookup
+- Six API instances behind an Nginx load balancer
+- Kafka prediction events, monitoring, and data-drift checks
+- Load, reliability, and failure testing
+
+**Measured result**
+
+The E7 experiment reduced test-set business cost by approximately **30% versus E5** on the PaySim simulation, with fewer false positives and missed fraud cases.
+
+<sub>PaySim is a simulator. These metrics are not a claim of real-world production performance.</sub>
 
 **Stack:** Python · XGBoost · FastAPI · Nginx · Kafka · SQL
 
-[Explore repository](https://github.com/youssefelzahar/Real-Time-Transaction-Fraud-Detection)
+[Explore repository →](https://github.com/youssefelzahar/Real-Time-Transaction-Fraud-Detection)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🧠 Multi-Organization RAG Platform
 
-A document intelligence platform for multiple organizations, with tenant data isolation and role-based access.
+A document intelligence application that lets multiple organizations query their own documents using natural language.
 
-- Document ingestion, extraction and chunking
-- Semantic retrieval with ChromaDB
-- LLM-based answer generation with Ollama
-- Organization-level data isolation and RBAC
-- Knowledge graph entity and relationship extraction
-- FastAPI backend and Flutter interface
+**What I built**
+- Document ingestion, extraction, chunking, and indexing
+- Semantic retrieval using ChromaDB
+- LLM-powered responses with Ollama
+- Organization-level data isolation and role-based access
+- Knowledge graph generation from entities and relationships
+- FastAPI backend and Flutter chat interface
+- MCP-connected document and data services
+
+**Core idea**
+
+Combine semantic retrieval, structured knowledge, and organization-aware access boundaries to make document knowledge easier to query.
 
 **Stack:** Python · FastAPI · Ollama · ChromaDB · MySQL · Flutter · MCP
 
-[Explore repository](https://github.com/youssefelzahar/multi-org-chatbot)
+[Explore repository →](https://github.com/youssefelzahar/multi-org-chatbot)
 
 </td>
 </tr>
@@ -95,18 +171,26 @@ A document intelligence platform for multiple organizations, with tenant data is
 
 ### 🔎 AI Root Cause Analysis Platform
 
-An analytics and AI platform designed to investigate KPI movements, surface contributing segments and produce evidence-backed business explanations.
+An analytics platform that investigates KPI movements, identifies contributing segments, and creates evidence-backed explanations for business users.
 
-- Data profiling, validation and KPI readiness
-- Anomaly detection and historical comparisons
-- Contribution analysis and driver decomposition
-- Evidence, query traces and investigation history
-- AI-assisted analytical planning and grounded explanations
-- FastAPI services, SQL integrations and a modern web interface
+**What I built**
+- CSV ingestion, data profiling, and schema validation
+- Out-of-core profiling for large CSV datasets using DuckDB
+- KPI detection, definition, and SQL Server integration
+- Contribution analysis, anomaly detection, and driver decomposition
+- Persisted investigations with structured evidence and query traces
+- AI analyst that plans analysis and explains grounded results
+- FastAPI backend and Next.js frontend
 
-**Stack:** Python · FastAPI · SQL · DuckDB · Pandas · LLM integration
+**Engineering highlights**
 
-[Explore repository](https://github.com/youssefelzahar/AI-Root-Cause-Analysis-Platform-BRD)
+- The analytical engine computes results deterministically; the AI layer works from the resulting evidence rather than inventing metrics.
+- Findings include provenance through evidence records and query traces.
+- The repository currently documents **678 tests** across its analysis, API, and AI layers.
+
+**Stack:** Python · FastAPI · DuckDB · SQL Server · PostgreSQL · Ollama · Next.js
+
+[Explore repository →](https://github.com/youssefelzahar/AI-Root-Cause-Analysis-Platform-BRD)
 
 </td>
 </tr>
@@ -114,80 +198,52 @@ An analytics and AI platform designed to investigate KPI movements, surface cont
 
 ---
 
-## `> experience`
+## `> professional_experience`
 
 | Role | Organization | Period |
 |---|---|---|
 | ERP & Data Analyst | 3Brothers · Cairo, Egypt | Nov 2025 – Present |
 | Full Stack Data Scientist Intern | Fixed Solutions · Cairo, Egypt | Jul 2025 – Oct 2025 |
 | Freelance Data Analyst | FreelanceYard | Apr 2025 – Present |
-| Machine Learning for Data Analysis Intern | NTI – Digital Egypt Youth | 2024–2025 |
+| Machine Learning for Data Analysis Intern | NTI – Digital Egypt Youth | Internship |
 
 **Selected work**
 - Extracting and analyzing ERP data from Infor LN and Odoo using SQL.
 - Building Power BI dashboards and automating KPI reporting.
-- Developing AI-agent workflows, ML solutions and Flask/FastAPI services.
+- Developing AI-agent workflows, machine learning solutions, and Flask/FastAPI services.
 - Delivering business-focused analysis and reporting.
 
 ---
 
-## `> tech_stack`
+## `> technical_toolkit`
+
+| Area | Tools & Technologies |
+|---|---|
+| Programming | Python, SQL, PHP |
+| Data analysis & BI | Pandas, NumPy, Polars, Power BI, SSRS |
+| Machine learning | Scikit-learn, XGBoost, LightGBM, CatBoost, Statsmodels |
+| AI & RAG | Ollama, Hugging Face, embeddings, ChromaDB, LangChain, MCP |
+| Backend & APIs | FastAPI, Flask, Laravel, REST APIs |
+| Databases | PostgreSQL, MySQL, SQL Server, DuckDB |
+| Frontend | Flutter, React, Next.js |
+| Engineering & automation | Docker, Git, GitHub Actions, n8n |
+| ERP | Infor LN, Odoo |
 
 <div align="center">
 
-**Programming & Data**
-
-<img src="https://skillicons.dev/icons?i=python,php,sql,mysql,postgres,git" />
-
-**ML, AI & Data Platforms**
-
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,docker,fastapi,azure,linux" />
+<img src="https://skillicons.dev/icons?i=python,php,mysql,postgres,docker,fastapi,git,linux,react,flutter" alt="Core technology icons"/>
 
 </div>
 
-| Area | Tools |
-|---|---|
-| Data analysis | Pandas, NumPy, Polars, SQL, Power BI, SSRS |
-| Machine learning | Scikit-learn, XGBoost, LightGBM, CatBoost, Statsmodels |
-| LLM & RAG | Ollama, Hugging Face, embeddings, ChromaDB, LangChain |
-| Backend | FastAPI, Flask, Laravel, REST APIs |
-| Data & storage | PostgreSQL, MySQL, SQL Server, DuckDB |
-| Engineering | Docker, Git, GitHub Actions, n8n |
-| ERP | Infor LN, Odoo |
-
 ---
 
-## `> system_design_and_scaling`
+## `> current_focus`
 
-```mermaid
-flowchart LR
-    U["Users / Clients"] --> G["API Gateway / Load Balancer"]
-    G --> API["Backend Services"]
-    API --> ML["ML Inference"]
-    API --> AI["LLM / RAG Agents"]
-    API --> DB[("Operational Database")]
-    API --> Q["Message Queue"]
-    ML --> MON["Monitoring & Observability"]
-    AI --> MON
-    DB --> MON
-    Q --> MON
-```
-
-Areas I study and apply:
-- API gateways, load balancing and service boundaries
-- Database design, caching and asynchronous processing
-- Model serving, monitoring and evaluation
-- Reliability, observability and horizontal scaling
-
----
-
-## `> currently_learning`
-
-- Multi-agent systems and agent orchestration
-- LLM evaluation and observability
+- LLM evaluation, observability, and reliable AI application design
+- Multi-agent orchestration and tool-using systems
 - Causal inference and graph machine learning
 - Microsoft Fabric and modern data engineering
-- MLOps and scalable ML systems
+- MLOps, model serving, and scalable ML systems
 
 ---
 
@@ -203,9 +259,7 @@ El Shorouk Academy · Class of 2022
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=youssefelzahar&show_icons=true&hide_border=true&bg_color=071321&title_color=39D98A&icon_color=25C6DA&text_color=E6EDF3" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=youssefelzahar&layout=compact&hide_border=true&bg_color=071321&title_color=39D98A&text_color=E6EDF3" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=youssefelzahar&hide_border=true&background=071321&ring=39D98A&fire=F5A623&currStreakLabel=39D98A&sideLabels=E6EDF3&dates=9AA8B7" alt="GitHub contribution streak"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=youssefelzahar&layout=compact&hide_border=true&bg_color=071321&title_color=39D98A&text_color=E6EDF3" alt="Most used languages"/>
 
 </div>
 
@@ -213,12 +267,13 @@ El Shorouk Academy · Class of 2022
 
 <div align="center">
 
-<img src="assets/pixel-mascot.gif" width="150" alt="Animated pixel-art mascot"/>
+<img src="assets/pixel-mascot.gif" width="140" alt="Animated pixel-art mascot"/>
 
-**Let's build something useful with data and AI.**
+### Let's turn data into intelligence — and intelligence into products.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/youssef-elzahar-620855186/) ·
-[Explore my repositories](https://github.com/youssefelzahar?tab=repositories) ·
-[Send me an email](mailto:youssefalzahar12@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/youssef-elzahar-620855186/) ·
+[Portfolio](https://youssefelzahar.github.io/) ·
+[Repositories](https://github.com/youssefelzahar?tab=repositories) ·
+[Email](mailto:youssefalzahar12@gmail.com)
 
 </div>
